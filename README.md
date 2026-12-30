@@ -98,3 +98,12 @@ AI-powered network intrusion detection project focused on identifying suspicious
 ---
 
 *Always learning, building and exploring new technologies.*
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbhishekHC04&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbhishekHC04&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AbhishekHC04&theme=tokyonight)
